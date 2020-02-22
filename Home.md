@@ -1,0 +1,24 @@
+# Terceira parte Render Baseado em Física
+## Alunos: Gustavo Menezes Henriques e Ítalo Nicácio dos Santos de Gomes Figueiredo
+### 1.Introdução
+
+Esse trabalho tem como intuito implementar a câmera pinhole(em uma posição arbitrária), e um carregador de malhas 3D para o renderizador que está sendo desenvolvido durante a disciplina de render baseado em física.
+
+### 2.Desenvolvimento
+
+Para a implementação foi usado como base a câmera ortográfica que já havia sido implementado pelo professor, fazendo alterações para se adaptar a uma câmera do tipo pinhole.
+
+**-Alterações:**
+
+**.Os raios lançados partem de um mesmo ponto de origem(Diferente da ortográfica)**
+
+![](https://www.imagemhost.com.br/image/10rAM)
+
+**.Distância entre o ponto focal e a tela**
+
+**.Exemplo com esferas**
+
+Depois da implementação da câmera perspectiva, tornou-se necessário o carregamento de objetos mais concreto que apensas esferas e triângulos, sendo assim, foi implementado com a ajuda da biblioteca assimp, onde será possível carregar um arquivo .obj(vindo do blender por exemplo), que nada mais é que uma lista com vários triângulos(que já conseguimos renderizar).
+
+**.Reultado com carregador de malhas:**
+
