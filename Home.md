@@ -37,3 +37,6 @@ Figura 3 - Malha carregada com o atributo de cor
 ### 3.Conclusão
 
 Foi colocado em prática a parte teórica vista em sala sobre o modelo matemático de uma câmera perspectiva resultando em um excelente aprendizado, junto com uma funcionalidade importante para o render que é o carregador de malhas 3D.
+
+### 4.Referências
+.Slides aulas
