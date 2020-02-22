@@ -33,3 +33,7 @@ Depois da implementação da câmera perspectiva, tornou-se necessário o carreg
 ![](https://i.postimg.cc/xdYj2gzG/Whats-App-Image-2020-02-21-at-14-11-46.jpg)
 
 Figura 3 - Malha carregada com o atributo de cor
+
+### 3.Conclusão
+
+Foi colocado em prática a parte teórica vista em sala sobre o modelo matemático de uma câmera perspectiva resultando em um excelente aprendizado, junto com uma funcionalidade importante para o render que é o carregador de malhas 3D.
