@@ -20,11 +20,13 @@ Figura 1 - Raios saindo do mesmo ponto
 
 ![](https://i.postimg.cc/bNhqb3m7/camera1.png)
 
+Figura 2 - Distância entre a tela e o foco
+
 **.Exemplo com esferas**
 
 ![](https://i.postimg.cc/DZTXRq2R/imagens-render.jpg)
 
-Figura 2 - Câmera perspectiva 
+Figura 3 - Câmera perspectiva 
 
 Depois da implementação da câmera perspectiva, tornou-se necessário o carregamento de objetos mais concreto que apensas esferas e triângulos, sendo assim, foi implementado com a ajuda da biblioteca assimp, onde será possível carregar um arquivo .obj(vindo do blender por exemplo), que nada mais é que uma lista com vários triângulos(que já conseguimos renderizar).
 
@@ -32,7 +34,7 @@ Depois da implementação da câmera perspectiva, tornou-se necessário o carreg
 
 ![](https://i.postimg.cc/xdYj2gzG/Whats-App-Image-2020-02-21-at-14-11-46.jpg)
 
-Figura 3 - Malha carregada com o atributo de cor
+Figura 4 - Malha carregada com o atributo de cor
 
 ### 3.Conclusão
 
