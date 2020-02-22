@@ -17,6 +17,8 @@ Figura 1 - Raios saindo do mesmo ponto
 
 **.Distância entre o ponto focal e a tela**
 
+![](https://i.postimg.cc/bNhqb3m7/camera1.png)
+
 **.Exemplo com esferas**
 
 ![](https://i.postimg.cc/DZTXRq2R/imagens-render.jpg)
