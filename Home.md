@@ -13,6 +13,7 @@ Para a implementação foi usado como base a câmera ortográfica que já havia 
 **.Os raios lançados partem de um mesmo ponto de origem(Diferente da ortográfica)**
 
 ![](https://i.postimg.cc/MHXKLTjh/camera.png)
+
 Figura 1 - Raios saindo do mesmo ponto
 
 **.Distância entre o ponto focal e a tela**
@@ -22,6 +23,7 @@ Figura 1 - Raios saindo do mesmo ponto
 **.Exemplo com esferas**
 
 ![](https://i.postimg.cc/DZTXRq2R/imagens-render.jpg)
+
 Figura 2 - Câmera perspectiva 
 
 Depois da implementação da câmera perspectiva, tornou-se necessário o carregamento de objetos mais concreto que apensas esferas e triângulos, sendo assim, foi implementado com a ajuda da biblioteca assimp, onde será possível carregar um arquivo .obj(vindo do blender por exemplo), que nada mais é que uma lista com vários triângulos(que já conseguimos renderizar).
@@ -29,4 +31,5 @@ Depois da implementação da câmera perspectiva, tornou-se necessário o carreg
 **.Reultado com carregador de malhas:**
 
 ![](https://i.postimg.cc/xdYj2gzG/Whats-App-Image-2020-02-21-at-14-11-46.jpg)
+
 Figura 3 - Malha carregada com o atributo de cor
